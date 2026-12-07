@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g1_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="g1_bolt" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#g1_bg)" />
+
+  <rect x="46" y="54" width="164" height="148" rx="26" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-width="16" />
+  <circle cx="88" cy="96" r="14" fill="#93C5FD" />
+  <path d="M56 184 L104 128 L138 164 L162 140 L200 184 Z" fill="#FFFFFF" fill-opacity="0.9" />
+
+  <path d="M158 34 L106 130 H148 L128 222 L202 114 H158 Z" fill="url(#g1_bolt)" stroke="#0F172A" stroke-width="12" stroke-linejoin="round" />
+</svg>
