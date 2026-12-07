@@ -17,8 +17,8 @@
 
 <table>
   <tr>
-    <td><img src="assets/screenshot-settings.png" alt="WebPQuick settings"></td>
-    <td><img src="assets/screenshot-convert.png" alt="WebPQuick conversion queue"></td>
+    <td><img src="assets/screenshot-settings.png" width="380" alt="WebPQuick settings"></td>
+    <td><img src="assets/screenshot-convert.png" width="380" alt="WebPQuick conversion queue"></td>
   </tr>
 </table>
 
